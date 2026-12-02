@@ -34,7 +34,7 @@ const CONFIG = {
     brandName: 'Bid Invitation',
     brandTag: 'Secure Portal',
     pill: 'Protected Document',
-    titleMain: 'CMHC',
+    titleMain: 'ANHAF',
     titleAccent: 'RFP',
     description: 'Secure access to your proposal documentation. Only authorized parties with valid credentials may view these records.',
     statRef: '248395',
